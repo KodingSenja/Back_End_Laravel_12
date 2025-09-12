@@ -17,4 +17,8 @@ Route::get('/products',[ProductController::class,'index']);
 Route::get('/products/{id}',[ProductController::class,'detail']);
 
 
+Route::get('/katalog-products',[ProductController::class,'katalog']);
 
+Route::delete('/products/{id}',[ProductController::class,'delete']);
+
+Route::post('/products/{id}',[ProductController::class,'update']);
